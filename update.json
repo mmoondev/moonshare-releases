@@ -7,9 +7,9 @@
     "notes": ""
   },
   "windows": {
-    "version": "1.3",
-    "url": "https://github.com/mmoondev/moonshare-releases/releases/download/1.3/MoonShare.exe",
-    "sha256": "47fd899ccf53330b25fa7355ce5e9b611f4e2b93b53ea0e11d01146eed730351",
+    "version": "1.4",
+    "url": "https://github.com/mmoondev/moonshare-releases/releases/download/1.4/MoonShare.exe",
+    "sha256": "88828d55d254634acd32cd406d303803740d3096d9819dd33ee93a9288ac3c46",
     "notes": ""
   }
 }
