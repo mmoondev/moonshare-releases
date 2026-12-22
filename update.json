@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 20,
-    "versionName": "1.4",
-    "url": "https://github.com/mmoondev/moonshare-releases/releases/download/1.4/MoonShare-1.4.apk",
-    "sha256": "62242e2c3f8bf877950afa4a37adb4f6356cec9365397cf9c9f78644b99e06f5",
+    "versionCode": 22,
+    "versionName": "1.6",
+    "url": "https://github.com/mmoondev/moonshare-releases/releases/download/1.6/MoonShare-1.6.apk",
+    "sha256": "0f4e024e2505d44e3ded51236492fe8b9d10c5c7b1a2a686bdc2f25aa8ebcf5c",
     "notes": ""
   },
   "windows": {
